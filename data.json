@@ -1,5 +1,5 @@
 {
-  "updated_at": "01 Dec 2026, 02:40 IST",
+  "updated_at": "01 Dec 2026, 03:40 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -17,7 +17,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 1,
+      "follower_delta": null,
       "email": "Meta account — email not exposed by Meta API"
     },
     {
@@ -225,11 +225,11 @@
       "followers": null,
       "posts": null,
       "posts_7d": 15,
-      "latest": "30 Nov 2026",
-      "latest_dt": "2026-11-30T21:59:18+05:30",
-      "latest_url": "https://www.youtube.com/shorts/-QlQysv_vJk",
+      "latest": "01 Dec 2026",
+      "latest_dt": "2026-12-01T03:12:05+05:30",
+      "latest_url": "https://www.youtube.com/shorts/_if6nMZiHtw",
       "latest_type": null,
-      "latest_title": "Top 5 Current Affairs Hinglish | Ep 184 | 30 November 2026 | #shorts",
+      "latest_title": "Top 5 Current Affairs Hinglish | Ep 185 | 1 December 2026 | #shorts",
       "health": "ok",
       "health_label": "Active",
       "follower_delta": null,
