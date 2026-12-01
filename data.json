@@ -1,5 +1,5 @@
 {
-  "updated_at": "01 Dec 2026, 07:40 IST",
+  "updated_at": "01 Dec 2026, 08:40 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -17,7 +17,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 1,
+      "follower_delta": null,
       "email": "Meta account — email not exposed by Meta API"
     },
     {
@@ -47,11 +47,11 @@
       "handle": "@sia.aesthetic_baddie",
       "url": "https://www.instagram.com/sia.aesthetic_baddie/",
       "followers": 14,
-      "posts": 142,
+      "posts": 143,
       "posts_7d": 15,
-      "latest": "30 Nov 2026, 20:43 IST",
-      "latest_dt": "2026-11-30T20:43:38+05:30",
-      "latest_url": "https://www.instagram.com/stories/sia.aesthetic_baddie/4041896263942020284",
+      "latest": "01 Dec 2026, 07:44 IST",
+      "latest_dt": "2026-12-01T07:44:34+05:30",
+      "latest_url": "https://www.instagram.com/reel/DgY4cr_M6PI/",
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
@@ -67,7 +67,7 @@
       "url": "https://www.instagram.com/memeaddaindia.post/",
       "followers": 1,
       "posts": 35,
-      "posts_7d": 2,
+      "posts_7d": 1,
       "latest": "28 Nov 2026, 08:02 IST",
       "latest_dt": "2026-11-28T08:02:57+05:30",
       "latest_url": "https://www.instagram.com/reel/DgRMJRluCh-/",
