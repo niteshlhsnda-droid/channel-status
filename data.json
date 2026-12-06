@@ -1,5 +1,5 @@
 {
-  "updated_at": "06 Dec 2026, 15:40 IST",
+  "updated_at": "06 Dec 2026, 16:40 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -17,7 +17,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 1,
+      "follower_delta": null,
       "email": "Meta account — email not exposed by Meta API"
     },
     {
@@ -66,14 +66,14 @@
       "handle": "@memeaddaindia.post",
       "url": "https://www.instagram.com/memeaddaindia.post/",
       "followers": 1,
-      "posts": 35,
-      "posts_7d": 0,
-      "latest": "28 Nov 2026, 08:02 IST",
-      "latest_dt": "2026-11-28T08:02:57+05:30",
-      "latest_url": "https://www.instagram.com/reel/DgRMJRluCh-/",
+      "posts": 36,
+      "posts_7d": 1,
+      "latest": "06 Dec 2026, 16:01 IST",
+      "latest_dt": "2026-12-06T16:01:03+05:30",
+      "latest_url": "https://www.instagram.com/reel/DgmpO_Uz2yZ/",
       "latest_type": "video",
-      "health": "stale",
-      "health_label": "Stale",
+      "health": "ok",
+      "health_label": "Active",
       "follower_delta": null,
       "email": "Meta account — email not exposed by Meta API"
     },
