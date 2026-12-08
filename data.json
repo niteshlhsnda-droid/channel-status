@@ -1,5 +1,5 @@
 {
-  "updated_at": "08 Dec 2026, 15:40 IST",
+  "updated_at": "08 Dec 2026, 16:40 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -9,11 +9,11 @@
       "handle": "@patna_pulse.post",
       "url": "https://www.instagram.com/patna_pulse.post/",
       "followers": 474,
-      "posts": 544,
+      "posts": 545,
       "posts_7d": 21,
-      "latest": "08 Dec 2026, 14:13 IST",
-      "latest_dt": "2026-12-08T14:13:50+05:30",
-      "latest_url": "https://www.instagram.com/reel/DgrmisIPPk1/",
+      "latest": "08 Dec 2026, 16:13 IST",
+      "latest_dt": "2026-12-08T16:13:04+05:30",
+      "latest_url": "https://www.instagram.com/reel/Dgr0LY5Pr7G/",
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
@@ -72,8 +72,8 @@
       "latest_dt": "2026-12-06T16:01:03+05:30",
       "latest_url": "https://www.instagram.com/reel/DgmpO_Uz2yZ/",
       "latest_type": "video",
-      "health": "ok",
-      "health_label": "Active",
+      "health": "quiet",
+      "health_label": "Quiet",
       "follower_delta": null,
       "email": "Meta account — email not exposed by Meta API"
     },
