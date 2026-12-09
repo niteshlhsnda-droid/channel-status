@@ -1,5 +1,5 @@
 {
-  "updated_at": "09 Dec 2026, 11:40 IST",
+  "updated_at": "09 Dec 2026, 12:40 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -17,7 +17,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": -1,
+      "follower_delta": null,
       "email": "Meta account — email not exposed by Meta API"
     },
     {
@@ -224,14 +224,14 @@
       "url": "https://www.youtube.com/channel/UCsOqDVFHEFv1f9rb4zF9nnA",
       "followers": null,
       "posts": null,
-      "posts_7d": 15,
-      "latest": "09 Dec 2026",
-      "latest_dt": "2026-12-09T09:06:12+05:30",
-      "latest_url": "https://www.youtube.com/shorts/zhDSTkqfxBs",
+      "posts_7d": 0,
+      "latest": null,
+      "latest_dt": null,
+      "latest_url": null,
       "latest_type": null,
-      "latest_title": "Top 5 Current Affairs Hinglish | Ep 217 | 9 December 2026 | #shorts",
-      "health": "ok",
-      "health_label": "Active",
+      "latest_title": null,
+      "health": "unknown",
+      "health_label": "Unknown",
       "follower_delta": null,
       "email": "MaticCretic Google account — email not on file"
     },
