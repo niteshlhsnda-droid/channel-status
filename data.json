@@ -1,5 +1,5 @@
 {
-  "updated_at": "13 Dec 2026, 13:40 IST",
+  "updated_at": "13 Dec 2026, 14:40 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -17,7 +17,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": -3,
+      "follower_delta": null,
       "email": "Meta account — email not exposed by Meta API"
     },
     {
@@ -46,16 +46,16 @@
       "name": "Sia",
       "handle": "@sia.aesthetic_baddie",
       "url": "https://www.instagram.com/sia.aesthetic_baddie/",
-      "followers": 13,
-      "posts": 1,
-      "posts_7d": 2,
-      "latest": "13 Dec 2026, 13:39 IST",
-      "latest_dt": "2026-12-13T13:39:43+05:30",
-      "latest_url": "https://www.instagram.com/reel/Dg4aoNMpRtD/",
+      "followers": 14,
+      "posts": 2,
+      "posts_7d": 3,
+      "latest": "13 Dec 2026, 13:47 IST",
+      "latest_dt": "2026-12-13T13:47:49+05:30",
+      "latest_url": "https://www.instagram.com/reel/Dg4biraJtec/",
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": null,
+      "follower_delta": 1,
       "email": "Meta account — email not exposed by Meta API"
     },
     {
