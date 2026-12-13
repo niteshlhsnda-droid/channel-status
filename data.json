@@ -1,5 +1,5 @@
 {
-  "updated_at": "13 Dec 2026, 21:40 IST",
+  "updated_at": "13 Dec 2026, 22:40 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -17,7 +17,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 1,
+      "follower_delta": null,
       "email": "Meta account — email not exposed by Meta API"
     },
     {
@@ -46,7 +46,7 @@
       "name": "Sia",
       "handle": "@sia.aesthetic_baddie",
       "url": "https://www.instagram.com/sia.aesthetic_baddie/",
-      "followers": 32,
+      "followers": 37,
       "posts": 10,
       "posts_7d": 10,
       "latest": "13 Dec 2026, 18:04 IST",
