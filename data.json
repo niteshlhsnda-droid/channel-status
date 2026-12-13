@@ -1,5 +1,5 @@
 {
-  "updated_at": "14 Dec 2026, 00:41 IST",
+  "updated_at": "14 Dec 2026, 01:41 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -28,14 +28,14 @@
       "handle": "@kids.stories.tales",
       "url": "https://www.instagram.com/kids.stories.tales/",
       "followers": 0,
-      "posts": 56,
-      "posts_7d": 0,
-      "latest": null,
-      "latest_dt": null,
-      "latest_url": null,
-      "latest_type": null,
-      "health": "unknown",
-      "health_label": "Unknown",
+      "posts": 61,
+      "posts_7d": 5,
+      "latest": "14 Dec 2026, 01:32 IST",
+      "latest_dt": "2026-12-14T01:32:54+05:30",
+      "latest_url": "https://www.instagram.com/reel/Dg5sPJkM3nQ/",
+      "latest_type": "video",
+      "health": "ok",
+      "health_label": "Active",
       "follower_delta": null,
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -46,7 +46,7 @@
       "name": "Sia",
       "handle": "@sia.aesthetic_baddie",
       "url": "https://www.instagram.com/sia.aesthetic_baddie/",
-      "followers": 46,
+      "followers": 49,
       "posts": 10,
       "posts_7d": 13,
       "latest": "13 Dec 2026, 23:30 IST",
