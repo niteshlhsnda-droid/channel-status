@@ -1,5 +1,5 @@
 {
-  "updated_at": "14 Dec 2026, 22:55 IST",
+  "updated_at": "14 Dec 2026, 23:54 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -29,15 +29,15 @@
       "handle": "@bollywoodbuzz.post",
       "url": "https://www.instagram.com/bollywoodbuzz.post/",
       "followers": 66,
-      "posts": 21,
-      "posts_7d": 23,
-      "latest": "14 Dec 2026, 21:10 IST",
-      "latest_dt": "2026-12-14T21:10:10+05:30",
-      "latest_url": "https://www.instagram.com/reel/Dg7y9tdPMQ8/",
+      "posts": 22,
+      "posts_7d": 20,
+      "latest": "14 Dec 2026, 23:06 IST",
+      "latest_dt": "2026-12-14T23:06:39+05:30",
+      "latest_url": "https://www.instagram.com/reel/Dg8ATBFTaHI/",
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 2,
+      "follower_delta": null,
       "note": "Audit 14 Dec: 6/10 · 64 followers · 10/10 today (burst spacing leak; King trailer 15 Dec 12:15)",
       "email": "Meta account — email not exposed by Meta API"
     },
