@@ -1,5 +1,5 @@
 {
-  "updated_at": "14 Dec 2026, 21:54 IST",
+  "updated_at": "14 Dec 2026, 22:55 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -28,7 +28,7 @@
       "name": "Bollywood Buzz",
       "handle": "@bollywoodbuzz.post",
       "url": "https://www.instagram.com/bollywoodbuzz.post/",
-      "followers": 64,
+      "followers": 66,
       "posts": 21,
       "posts_7d": 23,
       "latest": "14 Dec 2026, 21:10 IST",
@@ -37,7 +37,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": null,
+      "follower_delta": 2,
       "note": "Audit 14 Dec: 6/10 · 64 followers · 10/10 today (burst spacing leak; King trailer 15 Dec 12:15)",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -109,14 +109,14 @@
       "handle": "@memeaddaindia.post",
       "url": "https://www.instagram.com/memeaddaindia.post/",
       "followers": 1,
-      "posts": 36,
-      "posts_7d": 0,
-      "latest": "06 Dec 2026, 16:01 IST",
-      "latest_dt": "2026-12-06T16:01:03+05:30",
-      "latest_url": "https://www.instagram.com/reel/DgmpO_Uz2yZ/",
+      "posts": 37,
+      "posts_7d": 1,
+      "latest": "14 Dec 2026, 22:02 IST",
+      "latest_dt": "2026-12-14T22:02:19+05:30",
+      "latest_url": "https://www.instagram.com/reel/Dg748BWQ-QL/",
       "latest_type": "video",
-      "health": "stale",
-      "health_label": "Stale",
+      "health": "ok",
+      "health_label": "Active",
       "follower_delta": null,
       "note": "Audit 14 Dec: 2/10 · 1 follower · 0 today, dark since 6 Dec · Sarkari decision pending",
       "email": "Meta account — email not exposed by Meta API"
