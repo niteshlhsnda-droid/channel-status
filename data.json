@@ -1,5 +1,5 @@
 {
-  "updated_at": "16 Dec 2026, 04:55 IST",
+  "updated_at": "16 Dec 2026, 05:55 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -9,12 +9,12 @@
       "handle": "@patna_pulse.post",
       "url": "https://www.instagram.com/patna_pulse.post/",
       "followers": 606,
-      "posts": 599,
+      "posts": 600,
       "posts_7d": 21,
-      "latest": "15 Dec 2026, 18:44 IST",
-      "latest_dt": "2026-12-15T18:44:29+05:30",
-      "latest_url": "https://www.instagram.com/stories/patna_pulse.post/4052708012552606405",
-      "latest_type": "image",
+      "latest": "16 Dec 2026, 05:14 IST",
+      "latest_dt": "2026-12-16T05:14:45+05:30",
+      "latest_url": "https://www.instagram.com/reel/Dg_PNcGTYNH/",
+      "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
       "follower_delta": null,
@@ -68,7 +68,7 @@
       "name": "Hollywood Buzz",
       "handle": "@hollywood_buzz_usuk",
       "url": "https://www.instagram.com/hollywood_buzz_usuk/",
-      "followers": 6,
+      "followers": 7,
       "posts": 20,
       "posts_7d": 20,
       "latest": "16 Dec 2026, 04:32 IST",
@@ -77,7 +77,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": null,
+      "follower_delta": 1,
       "note": "Audit 14 Dec: 6/10 · 6 followers · 10/10 today · @hollywood_buzz_usuk live",
       "email": "Not on file"
     },
