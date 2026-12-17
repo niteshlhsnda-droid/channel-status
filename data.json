@@ -1,5 +1,5 @@
 {
-  "updated_at": "17 Dec 2026, 22:55 IST",
+  "updated_at": "17 Dec 2026, 23:55 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -9,15 +9,15 @@
       "handle": "@patna_pulse.post",
       "url": "https://www.instagram.com/patna_pulse.post/",
       "followers": 619,
-      "posts": 623,
+      "posts": 624,
       "posts_7d": 21,
-      "latest": "17 Dec 2026, 21:12 IST",
-      "latest_dt": "2026-12-17T21:12:11+05:30",
-      "latest_url": "https://www.instagram.com/reel/DhDhlPpOUoU/",
+      "latest": "17 Dec 2026, 23:10 IST",
+      "latest_dt": "2026-12-17T23:10:11+05:30",
+      "latest_url": "https://www.instagram.com/reel/DhDvFaSuv9B/",
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 1,
+      "follower_delta": null,
       "note": "Audit 14 Dec: 7/10 · 599 followers · 10/10 today",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -37,7 +37,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 1,
+      "follower_delta": null,
       "note": "Audit 14 Dec: 6/10 · 64 followers · 10/10 today (burst spacing leak; King trailer 15 Dec 12:15)",
       "email": "Meta account — email not exposed by Meta API"
     },
