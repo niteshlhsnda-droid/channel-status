@@ -1,5 +1,5 @@
 {
-  "updated_at": "18 Dec 2026, 21:55 IST",
+  "updated_at": "18 Dec 2026, 22:55 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -17,7 +17,7 @@
       "latest_type": "image",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": -1,
+      "follower_delta": null,
       "note": "Audit 14 Dec: 7/10 · 599 followers · 10/10 today",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -28,7 +28,7 @@
       "name": "Bollywood Buzz",
       "handle": "@bollywoodbuzz.post",
       "url": "https://www.instagram.com/bollywoodbuzz.post/",
-      "followers": 162,
+      "followers": 166,
       "posts": 57,
       "posts_7d": 20,
       "latest": "18 Dec 2026, 21:14 IST",
@@ -37,7 +37,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 2,
+      "follower_delta": 4,
       "note": "Audit 14 Dec: 6/10 · 64 followers · 10/10 today (burst spacing leak; King trailer 15 Dec 12:15)",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -109,15 +109,15 @@
       "handle": "@memeaddaindia.post",
       "url": "https://www.instagram.com/memeaddaindia.post/",
       "followers": 1,
-      "posts": 75,
+      "posts": 76,
       "posts_7d": 20,
-      "latest": "18 Dec 2026, 20:46 IST",
-      "latest_dt": "2026-12-18T20:46:20+05:30",
-      "latest_url": "https://www.instagram.com/reel/DhGDaTMTlVX/",
+      "latest": "18 Dec 2026, 22:01 IST",
+      "latest_dt": "2026-12-18T22:01:58+05:30",
+      "latest_url": "https://www.instagram.com/reel/DhGMFgvJWOc/",
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": -1,
+      "follower_delta": null,
       "note": "Audit 14 Dec: 2/10 · 1 follower · 0 today, dark since 6 Dec · Sarkari decision pending",
       "email": "Meta account — email not exposed by Meta API"
     },
