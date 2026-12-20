@@ -1,5 +1,5 @@
 {
-  "updated_at": "20 Dec 2026, 21:54 IST",
+  "updated_at": "20 Dec 2026, 22:54 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -17,7 +17,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 1,
+      "follower_delta": null,
       "note": "Audit 14 Dec: 7/10 · 599 followers · 10/10 today",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -28,7 +28,7 @@
       "name": "Bollywood Buzz",
       "handle": "@bollywoodbuzz.post",
       "url": "https://www.instagram.com/bollywoodbuzz.post/",
-      "followers": 193,
+      "followers": 196,
       "posts": 77,
       "posts_7d": 20,
       "latest": "20 Dec 2026, 21:15 IST",
@@ -109,11 +109,11 @@
       "handle": "@memeaddaindia.post",
       "url": "https://www.instagram.com/memeaddaindia.post/",
       "followers": 1,
-      "posts": 95,
+      "posts": 96,
       "posts_7d": 20,
-      "latest": "20 Dec 2026, 20:47 IST",
-      "latest_dt": "2026-12-20T20:47:23+05:30",
-      "latest_url": "https://www.instagram.com/reel/DhLNHy9TjeL/",
+      "latest": "20 Dec 2026, 22:00 IST",
+      "latest_dt": "2026-12-20T22:00:39+05:30",
+      "latest_url": "https://www.instagram.com/reel/DhLVhGBzn_O/",
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
