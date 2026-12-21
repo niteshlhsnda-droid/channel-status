@@ -1,5 +1,5 @@
 {
-  "updated_at": "21 Dec 2026, 04:54 IST",
+  "updated_at": "21 Dec 2026, 05:54 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -37,7 +37,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 1,
+      "follower_delta": null,
       "note": "Audit 14 Dec: 6/10 · 64 followers · 10/10 today (burst spacing leak; King trailer 15 Dec 12:15)",
       "email": "Meta account — email not exposed by Meta API"
     },
