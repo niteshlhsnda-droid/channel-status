@@ -1,5 +1,5 @@
 {
-  "updated_at": "22 Dec 2026, 02:58 IST",
+  "updated_at": "22 Dec 2026, 03:58 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -37,7 +37,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 1,
+      "follower_delta": null,
       "note": "Audit 14 Dec: 6/10 · 64 followers · 10/10 today (burst spacing leak; King trailer 15 Dec 12:15)",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -57,7 +57,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 1,
+      "follower_delta": null,
       "note": "Audit 14 Dec: 5/10 · 0 followers · 15 live (cap breach) · @india_world_newsz live",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -269,11 +269,11 @@
       "followers": null,
       "posts": null,
       "posts_7d": 15,
-      "latest": "21 Dec 2026",
-      "latest_dt": "2026-12-21T20:59:58+05:30",
-      "latest_url": "https://www.youtube.com/shorts/cj9FfbHlonQ",
+      "latest": "22 Dec 2026",
+      "latest_dt": "2026-12-22T02:59:44+05:30",
+      "latest_url": "https://www.youtube.com/shorts/_Jt8mEanbfc",
       "latest_type": null,
-      "latest_title": "Top 5 Current Affairs Hinglish | Ep 267 | 21 December 2026 | #shorts",
+      "latest_title": "Top 5 Current Affairs Hinglish | Ep 268 | 22 December 2026 | #shorts",
       "health": "ok",
       "health_label": "Active",
       "follower_delta": null,
