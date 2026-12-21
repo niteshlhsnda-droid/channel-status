@@ -1,5 +1,5 @@
 {
-  "updated_at": "21 Dec 2026, 23:58 IST",
+  "updated_at": "22 Dec 2026, 00:58 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -8,7 +8,7 @@
       "name": "Patna Pulse",
       "handle": "@patna_pulse.post",
       "url": "https://www.instagram.com/patna_pulse.post/",
-      "followers": 631,
+      "followers": 633,
       "posts": 660,
       "posts_7d": 21,
       "latest": "21 Dec 2026, 19:50 IST",
@@ -17,7 +17,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": null,
+      "follower_delta": 2,
       "note": "Audit 14 Dec: 7/10 · 599 followers · 10/10 today",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -28,7 +28,7 @@
       "name": "Bollywood Buzz",
       "handle": "@bollywoodbuzz.post",
       "url": "https://www.instagram.com/bollywoodbuzz.post/",
-      "followers": 232,
+      "followers": 235,
       "posts": 88,
       "posts_7d": 20,
       "latest": "21 Dec 2026, 22:44 IST",
@@ -37,7 +37,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 1,
+      "follower_delta": 3,
       "note": "Audit 14 Dec: 6/10 · 64 followers · 10/10 today (burst spacing leak; King trailer 15 Dec 12:15)",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -69,11 +69,11 @@
       "handle": "@hollywood_buzz_usuk",
       "url": "https://www.instagram.com/hollywood_buzz_usuk/",
       "followers": 9,
-      "posts": 77,
+      "posts": 78,
       "posts_7d": 20,
-      "latest": "21 Dec 2026, 22:46 IST",
-      "latest_dt": "2026-12-21T22:46:37+05:30",
-      "latest_url": "https://www.instagram.com/reel/DhN_kGTOmHO/",
+      "latest": "22 Dec 2026, 00:41 IST",
+      "latest_dt": "2026-12-22T00:41:53+05:30",
+      "latest_url": "https://www.instagram.com/reel/DhOMvGnT1mE/",
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
