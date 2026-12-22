@@ -1,5 +1,5 @@
 {
-  "updated_at": "23 Dec 2026, 02:58 IST",
+  "updated_at": "23 Dec 2026, 03:58 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -37,7 +37,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 1,
+      "follower_delta": null,
       "note": "Audit 14 Dec: 6/10 · 64 followers · 10/10 today (burst spacing leak; King trailer 15 Dec 12:15)",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -269,11 +269,11 @@
       "followers": null,
       "posts": null,
       "posts_7d": 15,
-      "latest": "22 Dec 2026",
-      "latest_dt": "2026-12-22T20:55:40+05:30",
-      "latest_url": "https://www.youtube.com/shorts/OfwwgpTRfRs",
+      "latest": "23 Dec 2026",
+      "latest_dt": "2026-12-23T03:03:43+05:30",
+      "latest_url": "https://www.youtube.com/shorts/2WZzZHrNP4c",
       "latest_type": null,
-      "latest_title": "Top 5 Current Affairs Hinglish | Ep 271 | 22 December 2026 | #shorts",
+      "latest_title": "Top 5 Current Affairs Hinglish | Ep 272 | 23 December 2026 | #shorts",
       "health": "ok",
       "health_label": "Active",
       "follower_delta": null,
