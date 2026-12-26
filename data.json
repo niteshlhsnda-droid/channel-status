@@ -1,5 +1,5 @@
 {
-  "updated_at": "27 Dec 2026, 01:25 IST",
+  "updated_at": "27 Dec 2026, 02:25 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -17,7 +17,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 1,
+      "follower_delta": null,
       "note": "Audit 14 Dec: 7/10 · 599 followers · 10/10 today",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -28,7 +28,7 @@
       "name": "Bollywood Buzz",
       "handle": "@bollywoodbuzz.post",
       "url": "https://www.instagram.com/bollywoodbuzz.post/",
-      "followers": 678,
+      "followers": 685,
       "posts": 140,
       "posts_7d": 4,
       "latest": "26 Dec 2026, 21:08 IST",
@@ -37,7 +37,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 3,
+      "follower_delta": 7,
       "note": "Audit 14 Dec: 6/10 · 64 followers · 10/10 today (burst spacing leak; King trailer 15 Dec 12:15)",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -89,11 +89,11 @@
       "handle": "@glambuzz.post",
       "url": "https://www.instagram.com/glambuzz.post/",
       "followers": 5,
-      "posts": 126,
+      "posts": 127,
       "posts_7d": 4,
-      "latest": "27 Dec 2026, 00:36 IST",
-      "latest_dt": "2026-12-27T00:36:20+05:30",
-      "latest_url": "https://www.instagram.com/reel/DhbEGPFOxsJ/",
+      "latest": "27 Dec 2026, 02:06 IST",
+      "latest_dt": "2026-12-27T02:06:08+05:30",
+      "latest_url": "https://www.instagram.com/reel/DhbOXtnOgi3/",
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
