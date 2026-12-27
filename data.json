@@ -1,5 +1,5 @@
 {
-  "updated_at": "27 Dec 2026, 15:25 IST",
+  "updated_at": "27 Dec 2026, 16:25 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -8,7 +8,7 @@
       "name": "Patna Pulse",
       "handle": "@patna_pulse.post",
       "url": "https://www.instagram.com/patna_pulse.post/",
-      "followers": 722,
+      "followers": 723,
       "posts": 717,
       "posts_7d": 5,
       "latest": "27 Dec 2026, 15:24 IST",
@@ -17,7 +17,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": null,
+      "follower_delta": 1,
       "note": "Audit 14 Dec: 7/10 · 599 followers · 10/10 today",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -28,7 +28,7 @@
       "name": "Bollywood Buzz",
       "handle": "@bollywoodbuzz.post",
       "url": "https://www.instagram.com/bollywoodbuzz.post/",
-      "followers": 708,
+      "followers": 709,
       "posts": 146,
       "posts_7d": 4,
       "latest": "27 Dec 2026, 15:13 IST",
@@ -37,7 +37,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 2,
+      "follower_delta": 1,
       "note": "Audit 14 Dec: 6/10 · 64 followers · 10/10 today (burst spacing leak; King trailer 15 Dec 12:15)",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -109,11 +109,11 @@
       "handle": "@memeaddaindia.post",
       "url": "https://www.instagram.com/memeaddaindia.post/",
       "followers": 1,
-      "posts": 160,
+      "posts": 161,
       "posts_7d": 4,
-      "latest": "27 Dec 2026, 13:05 IST",
-      "latest_dt": "2026-12-27T13:05:06+05:30",
-      "latest_url": "https://www.instagram.com/reel/DhcZxfuuRTk/",
+      "latest": "27 Dec 2026, 16:02 IST",
+      "latest_dt": "2026-12-27T16:02:48+05:30",
+      "latest_url": "https://www.instagram.com/reel/DhcuHoGuW7v/",
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
