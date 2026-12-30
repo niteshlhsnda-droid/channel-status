@@ -1,5 +1,5 @@
 {
-  "updated_at": "30 Dec 2026, 12:05 IST",
+  "updated_at": "30 Dec 2026, 13:05 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -37,7 +37,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 2,
+      "follower_delta": null,
       "note": "Audit 14 Dec: 6/10 · 64 followers · 10/10 today (burst spacing leak; King trailer 15 Dec 12:15)",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -109,11 +109,11 @@
       "handle": "@memeaddaindia.post",
       "url": "https://www.instagram.com/memeaddaindia.post/",
       "followers": 1,
-      "posts": 189,
+      "posts": 190,
       "posts_7d": 4,
-      "latest": "30 Dec 2026, 12:01 IST",
-      "latest_dt": "2026-12-30T12:01:28+05:30",
-      "latest_url": "https://www.instagram.com/reel/DhkA4EdvqKV/",
+      "latest": "30 Dec 2026, 13:03 IST",
+      "latest_dt": "2026-12-30T13:03:32+05:30",
+      "latest_url": "https://www.instagram.com/reel/DhkH-AOuUmJ/",
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
