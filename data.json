@@ -1,5 +1,5 @@
 {
-  "updated_at": "31 Dec 2026, 12:05 IST",
+  "updated_at": "31 Dec 2026, 13:05 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -8,7 +8,7 @@
       "name": "Patna Pulse",
       "handle": "@patna_pulse.post",
       "url": "https://www.instagram.com/patna_pulse.post/",
-      "followers": 840,
+      "followers": 849,
       "posts": 757,
       "posts_7d": 5,
       "latest": "31 Dec 2026, 11:17 IST",
@@ -17,7 +17,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 5,
+      "follower_delta": 9,
       "note": "Audit 14 Dec: 7/10 · 599 followers · 10/10 today",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -28,7 +28,7 @@
       "name": "Bollywood Buzz",
       "handle": "@bollywoodbuzz.post",
       "url": "https://www.instagram.com/bollywoodbuzz.post/",
-      "followers": 755,
+      "followers": 754,
       "posts": 183,
       "posts_7d": 4,
       "latest": "31 Dec 2026, 11:37 IST",
@@ -37,7 +37,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": null,
+      "follower_delta": -1,
       "note": "Audit 14 Dec: 6/10 · 64 followers · 10/10 today (burst spacing leak; King trailer 15 Dec 12:15)",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -77,7 +77,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 1,
+      "follower_delta": null,
       "note": "Audit 14 Dec: 6/10 · 6 followers · 10/10 today · @hollywood_buzz_usuk live",
       "email": "Not on file"
     },
@@ -109,11 +109,11 @@
       "handle": "@memeaddaindia.post",
       "url": "https://www.instagram.com/memeaddaindia.post/",
       "followers": 1,
-      "posts": 199,
+      "posts": 200,
       "posts_7d": 4,
-      "latest": "31 Dec 2026, 12:00 IST",
-      "latest_dt": "2026-12-31T12:00:29+05:30",
-      "latest_url": "https://www.instagram.com/reel/DhmljEmPWKq/",
+      "latest": "31 Dec 2026, 13:03 IST",
+      "latest_dt": "2026-12-31T13:03:26+05:30",
+      "latest_url": "https://www.instagram.com/reel/DhmswR7sYdp/",
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
