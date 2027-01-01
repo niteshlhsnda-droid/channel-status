@@ -1,5 +1,5 @@
 {
-  "updated_at": "01 Jan 2027, 12:05 IST",
+  "updated_at": "01 Jan 2027, 13:05 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -28,7 +28,7 @@
       "name": "Bollywood Buzz",
       "handle": "@bollywoodbuzz.post",
       "url": "https://www.instagram.com/bollywoodbuzz.post/",
-      "followers": 756,
+      "followers": 755,
       "posts": 193,
       "posts_7d": 4,
       "latest": "01 Jan 2027, 11:42 IST",
@@ -37,7 +37,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": null,
+      "follower_delta": -1,
       "note": "Audit 14 Dec: 6/10 · 64 followers · 10/10 today (burst spacing leak; King trailer 15 Dec 12:15)",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -109,11 +109,11 @@
       "handle": "@memeaddaindia.post",
       "url": "https://www.instagram.com/memeaddaindia.post/",
       "followers": 1,
-      "posts": 209,
+      "posts": 210,
       "posts_7d": 4,
-      "latest": "01 Jan 2027, 12:00 IST",
-      "latest_dt": "2027-01-01T12:00:29+05:30",
-      "latest_url": "https://www.instagram.com/reel/DhpKWxoMQgj/",
+      "latest": "01 Jan 2027, 13:02 IST",
+      "latest_dt": "2027-01-01T13:02:07+05:30",
+      "latest_url": "https://www.instagram.com/reel/DhpRaFlPPKX/",
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
