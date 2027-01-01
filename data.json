@@ -1,5 +1,5 @@
 {
-  "updated_at": "01 Jan 2027, 16:05 IST",
+  "updated_at": "01 Jan 2027, 17:05 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -68,7 +68,7 @@
       "name": "Hollywood Buzz",
       "handle": "@hollywood_buzz_usuk",
       "url": "https://www.instagram.com/hollywood_buzz_usuk/",
-      "followers": 15,
+      "followers": 16,
       "posts": 184,
       "posts_7d": 4,
       "latest": "01 Jan 2027, 14:34 IST",
@@ -77,7 +77,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": null,
+      "follower_delta": 1,
       "note": "Audit 14 Dec: 6/10 · 6 followers · 10/10 today · @hollywood_buzz_usuk live",
       "email": "Not on file"
     },
@@ -109,11 +109,11 @@
       "handle": "@memeaddaindia.post",
       "url": "https://www.instagram.com/memeaddaindia.post/",
       "followers": 1,
-      "posts": 211,
+      "posts": 212,
       "posts_7d": 4,
-      "latest": "01 Jan 2027, 16:01 IST",
-      "latest_dt": "2027-01-01T16:01:27+05:30",
-      "latest_url": "https://www.instagram.com/reel/Dhpl8M0vP9m/",
+      "latest": "01 Jan 2027, 17:01 IST",
+      "latest_dt": "2027-01-01T17:01:49+05:30",
+      "latest_url": "https://www.instagram.com/reel/Dhps1u7sdfv/",
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
