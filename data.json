@@ -1,5 +1,5 @@
 {
-  "updated_at": "01 Jan 2027, 06:05 IST",
+  "updated_at": "01 Jan 2027, 07:05 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -17,7 +17,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 1,
+      "follower_delta": null,
       "note": "Audit 14 Dec: 7/10 · 599 followers · 10/10 today",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -69,11 +69,11 @@
       "handle": "@hollywood_buzz_usuk",
       "url": "https://www.instagram.com/hollywood_buzz_usuk/",
       "followers": 15,
-      "posts": 180,
+      "posts": 181,
       "posts_7d": 4,
-      "latest": "01 Jan 2027, 04:42 IST",
-      "latest_dt": "2027-01-01T04:42:18+05:30",
-      "latest_url": "https://www.instagram.com/reel/DhoYOH7uO9h/",
+      "latest": "01 Jan 2027, 06:38 IST",
+      "latest_dt": "2027-01-01T06:38:15+05:30",
+      "latest_url": "https://www.instagram.com/reel/DholfKcM8Av/",
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
