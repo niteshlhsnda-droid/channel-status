@@ -1,5 +1,5 @@
 {
-  "updated_at": "02 Jan 2027, 22:05 IST",
+  "updated_at": "02 Jan 2027, 23:05 IST",
   "channels": [
     {
       "platform": "instagram",
@@ -17,7 +17,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": 2,
+      "follower_delta": null,
       "note": "Audit 14 Dec: 7/10 · 599 followers · 10/10 today",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -37,7 +37,7 @@
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
-      "follower_delta": -1,
+      "follower_delta": null,
       "note": "Audit 14 Dec: 6/10 · 64 followers · 10/10 today (burst spacing leak; King trailer 15 Dec 12:15)",
       "email": "Meta account — email not exposed by Meta API"
     },
@@ -69,11 +69,11 @@
       "handle": "@hollywood_buzz_usuk",
       "url": "https://www.instagram.com/hollywood_buzz_usuk/",
       "followers": 16,
-      "posts": 196,
+      "posts": 197,
       "posts_7d": 4,
-      "latest": "02 Jan 2027, 20:36 IST",
-      "latest_dt": "2027-01-02T20:36:44+05:30",
-      "latest_url": "https://www.instagram.com/reel/DhsqPX6uXQw/",
+      "latest": "02 Jan 2027, 22:37 IST",
+      "latest_dt": "2027-01-02T22:37:31+05:30",
+      "latest_url": "https://www.instagram.com/reel/Dhs4DbJuWie/",
       "latest_type": "video",
       "health": "ok",
       "health_label": "Active",
